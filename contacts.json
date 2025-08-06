@@ -1,0 +1,28 @@
+{
+  "data": [
+    {
+      "name": "",
+      "email": "",
+      "message": "",
+      "id": "1"
+    },
+    {
+      "id": "2",
+      "name": "Dipika",
+      "email": "dipika@gisurat.com",
+      "message": "NA"
+    },
+    {
+      "id": "3",
+      "name": "Dipika",
+      "email": "dipika1@gisurat.com",
+      "message": "NA"
+    },
+    {
+      "id": "0c75",
+      "name": "Dev",
+      "email": "dev@gmail.com",
+      "message": "NAA"
+    }
+  ]
+}
